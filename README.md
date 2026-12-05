@@ -2,6 +2,8 @@
 
 **Industrial Automation | PLC Programming | Rockwell Studio 5000**
 
+![HAS-200 automated manufacturing system](HAS200.webp)
+
 A team final project focused on ladder logic for the HAS-200 manufacturing system, including vacuum handling, pneumatic motion, conveyor control, sensors, and sequential process automation.
 
 ## Overview
@@ -32,13 +34,8 @@ The supplied **b_Production_Routine** in **Team07_Lab01** contains:
 
 ## Project files
 
-- **Production.pdf** — five-page export of the 26-rung production routine (to be added).
-- **images/HAS200.webp** — photograph of the HAS-200 training system (to be added).
-
-Once the files are present, they can be accessed using these relative paths:
-
-`Production.pdf`  
-`images/HAS200.webp`
+- 📄 [View production ladder logic (Production.pdf)](Production.pdf) — five-page export of the 26-rung production routine.
+- 🖼️ [View the HAS-200 equipment image (HAS200.webp)](HAS200.webp) — photograph of the manufacturing station, displayed above.
 
 ## Technical skills
 
