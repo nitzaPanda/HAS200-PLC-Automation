@@ -34,7 +34,7 @@ The supplied **b_Production_Routine** in **Team07_Lab01** contains:
 
 ## Project files
 
-- 📄 [View production ladder logic (Production.pdf)](Production.pdf) — five-page export of the 26-rung production routine.
+- 📄 [View production ladder logic (Production.pdf)](Production.pdf) — file export production routine.
 - 🖼️ [View the HAS-200 equipment image (HAS200.webp)](HAS200.webp) — photograph of the manufacturing station, displayed above.
 
 ## Technical skills
