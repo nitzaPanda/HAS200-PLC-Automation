@@ -41,8 +41,6 @@ The supplied **b_Production_Routine** in **Team07_Lab01** contains:
 
 - Rockwell Studio 5000 / Logix Designer
 - PLC ladder diagram programming
-- TON timer instructions
-- XIC, XIO, OTE, OTL, and OTU
 - Sequential control using step bits
 - Digital I/O and position sensor feedback
 - Pneumatic and vacuum actuation
@@ -50,10 +48,5 @@ The supplied **b_Production_Routine** in **Team07_Lab01** contains:
 
 ## Notes
 
-This repository documents an academic **team** project. The exported routine demonstrates the programmed sequence; test outcomes and individual contributions should be documented separately.
-
-**Important:** A few rung comments appear inconsistent with the actual output actions (including rungs 3, 18, and 25). Verify against the physical station before treating those comments as operational descriptions.
-
-## Author
-
-Danitza Jimenez · Team 07 · December 2026
+This repository documents an academic **team** project. The exported routine demonstrates the programmed sequence.
+Team 07 · December 2026
