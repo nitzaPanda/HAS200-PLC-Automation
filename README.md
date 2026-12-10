@@ -14,9 +14,9 @@ The production routine coordinates actuator movement and transitions using discr
 
 The supplied **b_Production_Routine** in **Team07_Lab01** contains:
 
-- 26 ladder logic rungs (numbered 0–25)
-- 12 production step bits (`Prod_Step.0` through `Prod_Step.11`)
-- 11 TON instances (`Reset_Timer[0]` through `Reset_Timer[10]`)
+- ladder logic rungs
+- production step bits
+- TON instances
 - OTL/OTU state control and sensor-based transitions
 
 ### Major operations
